@@ -1,0 +1,20 @@
+#detail-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+#songs-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#songs-list li {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
